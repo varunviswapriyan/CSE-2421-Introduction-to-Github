@@ -3,6 +3,7 @@ int main (void) {
 
 /* Defining an array of numbers*/
 int numbers[] = {1,2,3,4};
+/*Defining the loop counter variable*/
 int i;
 /*Initializng the sum variable to 0*/
 int sum = 0;
